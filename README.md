@@ -267,10 +267,11 @@ HTML · CSS · JavaScript · GitHub Pages
 ---
 
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ImalshaRidmani&theme=github-dark" alt="Contribution Graph"/>
+  <img src="https://ghchart.rshah.org/58A6FF/ImalshaRidmani" alt="GitHub Contribution Chart" width="100%"/>
 </p>
 
 ---
