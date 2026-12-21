@@ -274,6 +274,10 @@ HTML · CSS · JavaScript · GitHub Pages
   <img src="https://ghchart.rshah.org/58A6FF/ImalshaRidmani" alt="GitHub Contribution Chart" width="100%"/>
 </p>
 
+<p align="center">
+  <i>Every contribution is a step toward becoming a better software engineer.</i>
+</p>
+
 ---
 
 ## 🐍 Contribution Snake
